@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: #203b50 url("park.png") right center / cover no-repeat;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+nav a {
+  color: #79c8ff;
+  margin-right: 20px;
+}
+
+h1, h2 {
+  color: #32c653;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  color: #087b32;
+  padding: 18px;
+  font-weight: bold;
+}
+
+#contact h2 {
+  display: inline-block;
+  background: #009647;
+  color: #071a10;
+  padding: 8px 24px;
+}
+
+address a {
+  color: white;
+}
