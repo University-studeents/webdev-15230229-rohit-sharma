@@ -233,4 +233,57 @@ address a {
   background:
     linear-gradient(90deg, rgba(19, 40, 55, 0.96), rgba(19, 40, 55, 0.72)),
     url("images/hero-background.jpg") center / cover no-repeat;
+}/* Tablet */
+@media (max-width: 900px) {
+  body {
+    padding-inline: 28px;
+  }
+
+  header, nav {
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+
+  .activities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  body {
+    padding-inline: 16px;
+  }
+
+  .welcome {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+  }
+
+  .welcome img {
+    width: 100%;
+    max-width: none;
+    height: auto;
+  }
+
+  .welcome h1 {
+    font-size: 2rem;
+  }
+
+  .activities,
+  .member-area {
+    grid-template-columns: 1fr;
+  }
+
+  .member-area,
+  .member-forms section {
+    padding: 16px;
+  }
+
+  .account-form input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
 }
